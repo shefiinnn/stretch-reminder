@@ -1369,6 +1369,11 @@ packages:
     cpu: [s390x]
     os: [linux]
 
+  '@rollup/rollup-linux-x64-gnu@4.71.1':
+    resolution: {integrity: sha512-fY3Xg/5OXMbBVGsVkXfHE5qrVeKOFX02+VXhrU0mYXO2583c4cXYaXYpFLuhNFmuXt2xjff074Vwptb3SrojVg==}
+    cpu: [x64]
+    os: [linux]
+
   '@rollup/rollup-linux-x64-musl@4.71.1':
     resolution: {integrity: sha512-XnU6zgMUGg/Wz17ByU7nvBv2ZZ+ckf4dbjlNHf6VoQGOq/B3/w27KOCE9tAHNdnmV79YnfNpxQc1f8bq34k3Ow==}
     cpu: [x64]
@@ -4115,6 +4120,9 @@ snapshots:
   '@rollup/rollup-linux-s390x-gnu@4.71.1':
     optional: true
 
+  '@rollup/rollup-linux-x64-gnu@4.71.1':
+    optional: true
+
   '@rollup/rollup-linux-x64-musl@4.71.1':
     optional: true
 
@@ -5110,6 +5118,7 @@ snapshots:
       '@rollup/rollup-linux-riscv64-gnu': 4.71.1
       '@rollup/rollup-linux-riscv64-musl': 4.71.1
       '@rollup/rollup-linux-s390x-gnu': 4.71.1
+      '@rollup/rollup-linux-x64-gnu': 4.71.1
       '@rollup/rollup-linux-x64-musl': 4.71.1
       '@rollup/rollup-openharmony-arm64': 4.71.1
       '@rollup/rollup-win32-arm64-msvc': 4.71.1
